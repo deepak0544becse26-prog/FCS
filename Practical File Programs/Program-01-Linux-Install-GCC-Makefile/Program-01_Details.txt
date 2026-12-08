@@ -7,7 +7,7 @@ PROGRAM 1  (Page 1 of the practical file)
 TITLE   : Installation: Configuration & Customisations of Linux; Introduction to GCC Compiler: Basics, Compilation, Execution, Time Stamping & Automating Execution using Makefile
 
 Student : Deepak Rawat
-Roll No : 2610990090
+Roll No : 2610990544
 Group   : G9   |   Semester / Batch : Ist (Semester 1), Batch 2026
 Faculty : Dr. Sunil Gupta, Associate Professor
 Mapped Course Outcome(s) : CO1, CO2
@@ -376,6 +376,6 @@ Q6. What is the difference between gcc -c and gcc -o?
      whereas gcc -o specifies the output filename for the linked executable.
 
 ====================================================================================================
-END OF PROGRAM 1 - Deepak Rawat (2610990090) - Chitkara University, Punjab
+END OF PROGRAM 1 - Deepak Rawat (2610990544) - Chitkara University, Punjab
 Screenshots referenced above are stored in the 'screenshots' folder next to this file.
 ====================================================================================================

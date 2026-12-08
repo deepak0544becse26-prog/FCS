@@ -2,7 +2,7 @@
 # ------------------------------------------------------------------
 # Program 5 - Inspecting process hierarchy and states
 # Fundamentals of Computer Science (26CSE0107) - Chitkara University
-# Author : Deepak Rawat | Roll No: 2610990090 | Group: G9
+# Author : Deepak Rawat | Roll No: 2610990544 | Group: G9
 # Commands compiled from the documented procedure/figures of the practical file.
 # ------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 # Program 9: Creating & Managing a GitHub Repository (Local & Remote Sync)
 
-> **Course:** Fundamentals of Computer Science (26CSE0107) &nbsp;|&nbsp; **Student:** Deepak Rawat (2610990090) &nbsp;|&nbsp; **Group:** G9  
+> **Course:** Fundamentals of Computer Science (26CSE0107) &nbsp;|&nbsp; **Student:** Deepak Rawat (2610990544) &nbsp;|&nbsp; **Group:** G9  
 > **Submitted to:** Dr. Sunil Gupta, Associate Professor &nbsp;|&nbsp; **Practical file page:** 51 &nbsp;|&nbsp; **Course Outcome(s):** CO4
 
 
@@ -65,4 +65,4 @@ A remote GitHub repository (github-sync-demo) was successfully created, linked t
 ![Figure 9.3](screenshots/figure-9-3.png)
 
 ---
-<sub>Back to the [master README](../../README.md) &nbsp;|&nbsp; Source: practical file of Deepak Rawat (2610990090), Chitkara University, Punjab.</sub>
+<sub>Back to the [master README](../../README.md) &nbsp;|&nbsp; Source: practical file of Deepak Rawat (2610990544), Chitkara University, Punjab.</sub>

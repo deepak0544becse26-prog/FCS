@@ -2,7 +2,7 @@
 # ------------------------------------------------------------------
 # Part B.3 - File time stamping with stat & touch
 # Fundamentals of Computer Science (26CSE0107) - Chitkara University
-# Author : Deepak Rawat | Roll No: 2610990090 | Group: G9
+# Author : Deepak Rawat | Roll No: 2610990544 | Group: G9
 # Commands reproduced from the practical file. Run step by step (some commands are interactive).
 # ------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 # Program 8: Basic Linux Command-Line Operations & Obtaining Help
 
-> **Course:** Fundamentals of Computer Science (26CSE0107) &nbsp;|&nbsp; **Student:** Deepak Rawat (2610990090) &nbsp;|&nbsp; **Group:** G9  
+> **Course:** Fundamentals of Computer Science (26CSE0107) &nbsp;|&nbsp; **Student:** Deepak Rawat (2610990544) &nbsp;|&nbsp; **Group:** G9  
 > **Submitted to:** Dr. Sunil Gupta, Associate Professor &nbsp;|&nbsp; **Practical file page:** 48 &nbsp;|&nbsp; **Course Outcome(s):** CO1
 
 
@@ -60,4 +60,4 @@ All Linux CLI file management, text inspection (cat, head, tail), documentation 
 ![Figure 8.2](screenshots/figure-8-2.png)
 
 ---
-<sub>Back to the [master README](../../README.md) &nbsp;|&nbsp; Source: practical file of Deepak Rawat (2610990090), Chitkara University, Punjab.</sub>
+<sub>Back to the [master README](../../README.md) &nbsp;|&nbsp; Source: practical file of Deepak Rawat (2610990544), Chitkara University, Punjab.</sub>

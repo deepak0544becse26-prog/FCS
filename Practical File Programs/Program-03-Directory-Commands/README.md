@@ -1,6 +1,6 @@
 # Program 3: Directory-Oriented Commands (cd, pwd, mkdir, rmdir)
 
-> **Course:** Fundamentals of Computer Science (26CSE0107) &nbsp;|&nbsp; **Student:** Deepak Rawat (2610990090) &nbsp;|&nbsp; **Group:** G9  
+> **Course:** Fundamentals of Computer Science (26CSE0107) &nbsp;|&nbsp; **Student:** Deepak Rawat (2610990544) &nbsp;|&nbsp; **Group:** G9  
 > **Submitted to:** Dr. Sunil Gupta, Associate Professor &nbsp;|&nbsp; **Practical file page:** 25 &nbsp;|&nbsp; **Course Outcome(s):** CO1
 
 
@@ -60,4 +60,4 @@ Directory-oriented commands were executed successfully. pwd -L displayed /home/d
 ![Figure 3.2](screenshots/figure-3-2.png)
 
 ---
-<sub>Back to the [master README](../../README.md) &nbsp;|&nbsp; Source: practical file of Deepak Rawat (2610990090), Chitkara University, Punjab.</sub>
+<sub>Back to the [master README](../../README.md) &nbsp;|&nbsp; Source: practical file of Deepak Rawat (2610990544), Chitkara University, Punjab.</sub>

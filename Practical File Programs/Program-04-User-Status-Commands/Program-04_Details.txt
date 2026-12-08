@@ -7,7 +7,7 @@ PROGRAM 4  (Page 29 of the practical file)
 TITLE   : Execute Basic and User Status Commands: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their Options
 
 Student : Deepak Rawat
-Roll No : 2610990090
+Roll No : 2610990544
 Group   : G9   |   Semester / Batch : Ist (Semester 1), Batch 2026
 Faculty : Dr. Sunil Gupta, Associate Professor
 Mapped Course Outcome(s) : CO1
@@ -111,6 +111,6 @@ Q3. What do the three numbers in uptime load average represent?
      minute, 5 minutes, and 15 minutes.
 
 ====================================================================================================
-END OF PROGRAM 4 - Deepak Rawat (2610990090) - Chitkara University, Punjab
+END OF PROGRAM 4 - Deepak Rawat (2610990544) - Chitkara University, Punjab
 Screenshots referenced above are stored in the 'screenshots' folder next to this file.
 ====================================================================================================

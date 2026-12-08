@@ -7,7 +7,7 @@ PROGRAM 3  (Page 25 of the practical file)
 TITLE   : Execute Directory-Oriented Commands: cd, pwd, mkdir, rmdir and their Options
 
 Student : Deepak Rawat
-Roll No : 2610990090
+Roll No : 2610990544
 Group   : G9   |   Semester / Batch : Ist (Semester 1), Batch 2026
 Faculty : Dr. Sunil Gupta, Associate Professor
 Mapped Course Outcome(s) : CO1
@@ -126,6 +126,6 @@ Q3. What permission does mode 755 grant on a directory?
      execute/traverse (r-x = 5).
 
 ====================================================================================================
-END OF PROGRAM 3 - Deepak Rawat (2610990090) - Chitkara University, Punjab
+END OF PROGRAM 3 - Deepak Rawat (2610990544) - Chitkara University, Punjab
 Screenshots referenced above are stored in the 'screenshots' folder next to this file.
 ====================================================================================================

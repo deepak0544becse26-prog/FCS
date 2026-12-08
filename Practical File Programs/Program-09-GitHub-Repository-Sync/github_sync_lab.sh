@@ -2,7 +2,7 @@
 # ------------------------------------------------------------------
 # Program 9 - GitHub repository creation & synchronisation
 # Fundamentals of Computer Science (26CSE0107) - Chitkara University
-# Author : Deepak Rawat | Roll No: 2610990090 | Group: G9
+# Author : Deepak Rawat | Roll No: 2610990544 | Group: G9
 # Commands reproduced from the practical file. Run step by step (some commands are interactive).
 # Step 1 (manual): create an EMPTY repo named github-sync-demo on github.com and copy its HTTPS URL.
 # ------------------------------------------------------------------

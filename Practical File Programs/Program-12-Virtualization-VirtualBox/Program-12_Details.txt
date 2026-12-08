@@ -7,7 +7,7 @@ PROGRAM 12  (Page 61 of the practical file)
 TITLE   : Understanding Virtualization by Creating and Using a Virtual Machine in Oracle VirtualBox
 
 Student : Deepak Rawat
-Roll No : 2610990090
+Roll No : 2610990544
 Group   : G9   |   Semester / Batch : Ist (Semester 1), Batch 2026
 Faculty : Dr. Sunil Gupta, Associate Professor
 Mapped Course Outcome(s) : CO1
@@ -125,6 +125,6 @@ Q3. What are two key advantages of virtualization?
      fault/security isolation (crashes or experiments inside a VM do not harm the host OS).
 
 ====================================================================================================
-END OF PROGRAM 12 - Deepak Rawat (2610990090) - Chitkara University, Punjab
+END OF PROGRAM 12 - Deepak Rawat (2610990544) - Chitkara University, Punjab
 Screenshots referenced above are stored in the 'screenshots' folder next to this file.
 ====================================================================================================

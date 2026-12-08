@@ -1,6 +1,6 @@
 # Program 6: Linux Memory Management (free, vmstat, malloc, sbrk, mmap)
 
-> **Course:** Fundamentals of Computer Science (26CSE0107) &nbsp;|&nbsp; **Student:** Deepak Rawat (2610990090) &nbsp;|&nbsp; **Group:** G9  
+> **Course:** Fundamentals of Computer Science (26CSE0107) &nbsp;|&nbsp; **Student:** Deepak Rawat (2610990544) &nbsp;|&nbsp; **Group:** G9  
 > **Submitted to:** Dr. Sunil Gupta, Associate Professor &nbsp;|&nbsp; **Practical file page:** 37 &nbsp;|&nbsp; **Course Outcome(s):** CO3
 
 
@@ -78,4 +78,4 @@ System-wide memory metrics were analyzed via free and vmstat. Direct sbrk() expa
 ![Figure 6.5](screenshots/figure-6-5.png)
 
 ---
-<sub>Back to the [master README](../../README.md) &nbsp;|&nbsp; Source: practical file of Deepak Rawat (2610990090), Chitkara University, Punjab.</sub>
+<sub>Back to the [master README](../../README.md) &nbsp;|&nbsp; Source: practical file of Deepak Rawat (2610990544), Chitkara University, Punjab.</sub>

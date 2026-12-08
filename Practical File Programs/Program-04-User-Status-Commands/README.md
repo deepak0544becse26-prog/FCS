@@ -1,6 +1,6 @@
 # Program 4: Basic & User Status Commands (su, sudo, man, who, uname, uptime, free ...)
 
-> **Course:** Fundamentals of Computer Science (26CSE0107) &nbsp;|&nbsp; **Student:** Deepak Rawat (2610990090) &nbsp;|&nbsp; **Group:** G9  
+> **Course:** Fundamentals of Computer Science (26CSE0107) &nbsp;|&nbsp; **Student:** Deepak Rawat (2610990544) &nbsp;|&nbsp; **Group:** G9  
 > **Submitted to:** Dr. Sunil Gupta, Associate Professor &nbsp;|&nbsp; **Practical file page:** 29 &nbsp;|&nbsp; **Course Outcome(s):** CO1
 
 
@@ -64,4 +64,4 @@ All user identity, privilege inspection, system telemetry, documentation, and te
 ![Figure 4.3](screenshots/figure-4-3.png)
 
 ---
-<sub>Back to the [master README](../../README.md) &nbsp;|&nbsp; Source: practical file of Deepak Rawat (2610990090), Chitkara University, Punjab.</sub>
+<sub>Back to the [master README](../../README.md) &nbsp;|&nbsp; Source: practical file of Deepak Rawat (2610990544), Chitkara University, Punjab.</sub>

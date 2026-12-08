@@ -142,6 +142,6 @@ Q3. What is the difference between git log --oneline and git log --stat?
      additionally lists modified files and insertion/deletion counts.
 
 ====================================================================================================
-END OF PROGRAM 7 - Deepak Rawat (2610990090) - Chitkara University, Punjab
+END OF PROGRAM 7 - Deepak Rawat (2610990544) - Chitkara University, Punjab
 Screenshots referenced above are stored in the 'screenshots' folder next to this file.
 ====================================================================================================

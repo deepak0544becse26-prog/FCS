@@ -7,7 +7,7 @@ PROGRAM 11  (Page 58 of the practical file)
 TITLE   : Creating and Configuring a Cloud-Based Virtual Machine & Performing Basic Linux Operations
 
 Student : Deepak Rawat
-Roll No : 2610990090
+Roll No : 2610990544
 Group   : G9   |   Semester / Batch : Ist (Semester 1), Batch 2026
 Faculty : Dr. Sunil Gupta, Associate Professor
 Mapped Course Outcome(s) : CO5
@@ -129,6 +129,6 @@ Q3. What does the '-gcp' suffix in uname -a kernel version indicate?
      cloud-specific virtual hardware drivers.
 
 ====================================================================================================
-END OF PROGRAM 11 - Deepak Rawat (2610990090) - Chitkara University, Punjab
+END OF PROGRAM 11 - Deepak Rawat (2610990544) - Chitkara University, Punjab
 Screenshots referenced above are stored in the 'screenshots' folder next to this file.
 ====================================================================================================

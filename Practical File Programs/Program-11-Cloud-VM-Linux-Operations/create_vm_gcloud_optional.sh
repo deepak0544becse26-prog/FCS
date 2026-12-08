@@ -2,7 +2,7 @@
 # ------------------------------------------------------------------
 # OPTIONAL - gcloud CLI equivalent of the console steps (not part of the original lab)
 # Fundamentals of Computer Science (26CSE0107) - Chitkara University
-# Author : Deepak Rawat | Roll No: 2610990090 | Group: G9
+# Author : Deepak Rawat | Roll No: 2610990544 | Group: G9
 # The lab itself used the Google Cloud Console. This is only a convenience reference.
 # ------------------------------------------------------------------
 
