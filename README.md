@@ -48,7 +48,7 @@ The course takes a student from installing a virtualised Linux system, through c
 | | |
 |---|---|
 | **Name** | Deepak Rawat |
-| **Roll No.** | 2610990090 |
+| **Roll No.** | 2610990544 |
 | **Programme** | Bachelor of Engineering - Computer Science & Engineering |
 | **Semester / Batch** | Ist (Semester 1) / 2026 |
 | **Group / Section** | G9 |
@@ -281,7 +281,7 @@ make clean    # removes *.o and *.exe
 
 ## Certificate & acknowledgement
 
-> *This is to certify that the Practical File of Fundamentals of Computer Science (26CSE0107) submitted by **Deepak Rawat**, Roll No. **2610990090**, Group **G9**, Semester Ist (Batch 2026), in partial fulfilment of the requirements for the award of the degree of Bachelor of Engineering in Computer Science & Engineering at Chitkara University, Punjab, is a bonafide record of practical work carried out under the supervision and guidance of **Dr. Sunil Gupta**, Associate Professor.*
+> *This is to certify that the Practical File of Fundamentals of Computer Science (26CSE0107) submitted by **Deepak Rawat**, Roll No. **2610990544**, Group **G9**, Semester Ist (Batch 2026), in partial fulfilment of the requirements for the award of the degree of Bachelor of Engineering in Computer Science & Engineering at Chitkara University, Punjab, is a bonafide record of practical work carried out under the supervision and guidance of **Dr. Sunil Gupta**, Associate Professor.*
 
 **Acknowledgement.** Sincere gratitude to **Dr. Sunil Gupta**, Associate Professor, Department of Computer Science & Engineering, Chitkara University, Punjab, for invaluable guidance, constant encouragement and insightful feedback throughout the course - and to the Department and laboratory staff for the computing infrastructure, virtualised Linux environments and technical support that made every experiment possible. Thanks also to my peers in Group G9 and my family for their continuous support.
 
@@ -301,7 +301,7 @@ Source code and scripts are released under the [MIT License](LICENSE). The pract
 
 <div align="center">
 
-**Deepak Rawat** · Roll No. 2610990090 · Group G9 · Sem Ist, Batch 2026<br>
+**Deepak Rawat** · Roll No. 2610990544 · Group G9 · Sem Ist, Batch 2026<br>
 B.E. Computer Science & Engineering · Chitkara University, Punjab<br>
 Submitted to **Dr. Sunil Gupta**, Associate Professor
 
